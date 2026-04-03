@@ -93,11 +93,12 @@ Seluruh variabel, baik input maupun output, menggunakan fungsi trapesium (`trapm
 
 ### Aturan Fuzzy
 
-Sistem ini menggunakan 13 aturan IF-THEN yang mencakup berbagai kombinasi kondisi input, di antaranya:
+Sistem ini menggunakan **81 aturan IF-THEN** yang mencakup seluruh kombinasi dari 3 himpunan fuzzy pada 4 variabel input (3⁴ = 81). Aturan disusun berdasarkan logika peningkatan kepuasan secara bertahap seiring meningkatnya nilai input. Berikut beberapa contoh aturan:
 
-- Jika semua aspek **Tidak Memuaskan**, maka kepuasan **Tidak Memuaskan**.
-- Jika kejelasan informasi dan persyaratan **Tidak Memuaskan**, namun kemampuan petugas dan sarpras **Memuaskan**, maka kepuasan **Cukup Memuaskan**.
-- Jika kejelasan informasi **Cukup Memuaskan**, persyaratan **Memuaskan**, kemampuan petugas **Memuaskan**, dan sarpras **Memuaskan**, maka kepuasan **Sangat Memuaskan**.
+- Jika semua aspek **Tidak Memuaskan**, maka kepuasan **Kurang Memuaskan**.
+- Jika kejelasan informasi **Tidak Memuaskan**, persyaratan **Tidak Memuaskan**, kemampuan petugas **Memuaskan**, dan sarpras **Memuaskan**, maka kepuasan **Memuaskan**.
+- Jika kejelasan informasi **Tidak Memuaskan**, persyaratan **Memuaskan**, kemampuan petugas **Memuaskan**, dan sarpras **Memuaskan**, maka kepuasan **Sangat Memuaskan**.
+- Jika kejelasan informasi **Cukup Memuaskan**, persyaratan **Cukup Memuaskan**, kemampuan petugas **Memuaskan**, dan sarpras **Memuaskan**, maka kepuasan **Sangat Memuaskan**.
 - Jika semua aspek **Memuaskan**, maka kepuasan **Sangat Memuaskan**.
 
 ### Contoh Input dan Output
